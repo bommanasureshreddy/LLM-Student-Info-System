@@ -1,0 +1,206 @@
+[
+    {
+        "student_id": "0",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 20.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Cyber Security.\nPreferred Learning Style: Reading/Writing.\nTechnical Skills: Machine Learning, Python.\nStudy Time Preference: Afternoon.\nCertification: Web Development.\nInternship Experience: No.\nBirth Place: Mumbai.\nHobby: Traveling."
+    },
+    {
+        "student_id": "1",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 19.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Reading/Writing.\nTechnical Skills: Arduino, IoT.\nStudy Time Preference: Morning.\nCertification: AI Basics.\nInternship Experience: Yes - Tech Mahindra.\nBirth Place: Hyderabad.\nHobby: Cricket."
+    },
+    {
+        "student_id": "2",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 18.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Visual.\nTechnical Skills: C, Embedded Systems.\nStudy Time Preference: Morning.\nCertification: Python Programming.\nInternship Experience: No.\nBirth Place: Delhi.\nHobby: Cricket."
+    },
+    {
+        "student_id": "3",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 20.\nYear of Study: 3.\nGraduation Year: 2026.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Auditory.\nTechnical Skills: Arduino, IoT.\nStudy Time Preference: Night.\nCertification: Web Development.\nInternship Experience: Yes - Infosys.\nBirth Place: Hyderabad.\nHobby: Photography."
+    },
+    {
+        "student_id": "4",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 18.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Auditory.\nTechnical Skills: Python, SQL.\nStudy Time Preference: Evening.\nCertification: Data Science Fundamentals.\nInternship Experience: No.\nBirth Place: Pune.\nHobby: Gaming."
+    },
+    {
+        "student_id": "5",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 24.\nYear of Study: 3.\nGraduation Year: 2026.\nAcademic Interest: Cyber Security.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: Python, SQL.\nStudy Time Preference: Evening.\nCertification: AI Basics.\nInternship Experience: Yes - Infosys.\nBirth Place: Vijayawada.\nHobby: Chess."
+    },
+    {
+        "student_id": "6",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 18.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Data Science.\nPreferred Learning Style: Visual.\nTechnical Skills: Arduino, IoT.\nStudy Time Preference: Night.\nCertification: Data Science Fundamentals.\nInternship Experience: No.\nBirth Place: Hyderabad.\nHobby: Gaming."
+    },
+    {
+        "student_id": "7",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 23.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Reading/Writing.\nTechnical Skills: C, Embedded Systems.\nStudy Time Preference: Night.\nCertification: Machine Learning.\nInternship Experience: Yes - Wipro.\nBirth Place: Pune.\nHobby: Traveling."
+    },
+    {
+        "student_id": "8",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 20.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Visual.\nTechnical Skills: Python, SQL.\nStudy Time Preference: Morning.\nCertification: Web Development.\nInternship Experience: No.\nBirth Place: Pune.\nHobby: Chess."
+    },
+    {
+        "student_id": "9",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 3.\nGraduation Year: 2026.\nAcademic Interest: Robotics.\nPreferred Learning Style: Reading/Writing.\nTechnical Skills: Data Analysis, Excel.\nStudy Time Preference: Night.\nCertification: Python Programming.\nInternship Experience: No.\nBirth Place: Delhi.\nHobby: Reading."
+    },
+    {
+        "student_id": "10",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Robotics.\nPreferred Learning Style: Auditory.\nTechnical Skills: Data Analysis, Excel.\nStudy Time Preference: Afternoon.\nCertification: Web Development.\nInternship Experience: Yes - Tech Mahindra.\nBirth Place: Bangalore.\nHobby: Chess."
+    },
+    {
+        "student_id": "11",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Cloud Computing.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: Arduino, IoT.\nStudy Time Preference: Evening.\nCertification: Python Programming.\nInternship Experience: No.\nBirth Place: Pune.\nHobby: Reading."
+    },
+    {
+        "student_id": "12",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 3.\nGraduation Year: 2026.\nAcademic Interest: Data Science.\nPreferred Learning Style: Visual.\nTechnical Skills: Data Analysis, Excel.\nStudy Time Preference: Evening.\nCertification: Machine Learning.\nInternship Experience: No.\nBirth Place: Bangalore.\nHobby: Traveling."
+    },
+    {
+        "student_id": "13",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 3.\nGraduation Year: 2026.\nAcademic Interest: Cloud Computing.\nPreferred Learning Style: Reading/Writing.\nTechnical Skills: Java, Web Development.\nStudy Time Preference: Morning.\nCertification: Data Science Fundamentals.\nInternship Experience: Yes - TCS.\nBirth Place: Pune.\nHobby: Chess."
+    },
+    {
+        "student_id": "14",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 24.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Auditory.\nTechnical Skills: C, Embedded Systems.\nStudy Time Preference: Evening.\nCertification: Machine Learning.\nInternship Experience: No.\nBirth Place: Delhi.\nHobby: Cricket."
+    },
+    {
+        "student_id": "15",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 20.\nYear of Study: 4.\nGraduation Year: 2025.\nAcademic Interest: Cloud Computing.\nPreferred Learning Style: Auditory.\nTechnical Skills: Data Analysis, Excel.\nStudy Time Preference: Morning.\nCertification: Web Development.\nInternship Experience: Yes - Wipro.\nBirth Place: Vijayawada.\nHobby: Photography."
+    },
+    {
+        "student_id": "16",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Machine Learning.\nPreferred Learning Style: Visual.\nTechnical Skills: Arduino, IoT.\nStudy Time Preference: Night.\nCertification: Cloud Computing.\nInternship Experience: Yes - Cognizant.\nBirth Place: Mumbai.\nHobby: Photography."
+    },
+    {
+        "student_id": "17",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 3.\nGraduation Year: 2026.\nAcademic Interest: Machine Learning.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: Python, SQL.\nStudy Time Preference: Evening.\nCertification: Web Development.\nInternship Experience: Yes - Tech Mahindra.\nBirth Place: Pune.\nHobby: Traveling."
+    },
+    {
+        "student_id": "18",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 24.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Machine Learning.\nPreferred Learning Style: Visual.\nTechnical Skills: Java, Web Development.\nStudy Time Preference: Evening.\nCertification: Cloud Computing.\nInternship Experience: No.\nBirth Place: Mumbai.\nHobby: Chess."
+    },
+    {
+        "student_id": "19",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 23.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Artificial Intelligence.\nPreferred Learning Style: Auditory.\nTechnical Skills: Java, Web Development.\nStudy Time Preference: Afternoon.\nCertification: Python Programming.\nInternship Experience: Yes - Cognizant.\nBirth Place: Mumbai.\nHobby: Photography."
+    },
+    {
+        "student_id": "20",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 18.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Machine Learning.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: Java, Web Development.\nStudy Time Preference: Morning.\nCertification: Cloud Computing.\nInternship Experience: Yes - Accenture.\nBirth Place: Hyderabad.\nHobby: Chess."
+    },
+    {
+        "student_id": "21",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 21.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Cyber Security.\nPreferred Learning Style: Visual.\nTechnical Skills: Arduino, IoT.\nStudy Time Preference: Morning.\nCertification: Web Development.\nInternship Experience: Yes - Wipro.\nBirth Place: Bangalore.\nHobby: Music."
+    },
+    {
+        "student_id": "22",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 20.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: C, Embedded Systems.\nStudy Time Preference: Evening.\nCertification: Web Development.\nInternship Experience: No.\nBirth Place: Pune.\nHobby: Chess."
+    },
+    {
+        "student_id": "23",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 21.\nYear of Study: 3.\nGraduation Year: 2026.\nAcademic Interest: Cyber Security.\nPreferred Learning Style: Visual.\nTechnical Skills: Python, SQL.\nStudy Time Preference: Afternoon.\nCertification: Machine Learning.\nInternship Experience: No.\nBirth Place: Bangalore.\nHobby: Cricket."
+    },
+    {
+        "student_id": "24",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 21.\nYear of Study: 4.\nGraduation Year: 2025.\nAcademic Interest: Cyber Security.\nPreferred Learning Style: Auditory.\nTechnical Skills: Data Analysis, Excel.\nStudy Time Preference: Evening.\nCertification: Python Programming.\nInternship Experience: No.\nBirth Place: Chennai.\nHobby: Photography."
+    },
+    {
+        "student_id": "25",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 20.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Data Science.\nPreferred Learning Style: Auditory.\nTechnical Skills: C, Embedded Systems.\nStudy Time Preference: Evening.\nCertification: Web Development.\nInternship Experience: Yes - Infosys.\nBirth Place: Bangalore.\nHobby: Gaming."
+    },
+    {
+        "student_id": "26",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Cyber Security.\nPreferred Learning Style: Visual.\nTechnical Skills: Arduino, IoT.\nStudy Time Preference: Evening.\nCertification: Machine Learning.\nInternship Experience: No.\nBirth Place: Vijayawada.\nHobby: Music."
+    },
+    {
+        "student_id": "27",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 24.\nYear of Study: 3.\nGraduation Year: 2026.\nAcademic Interest: Robotics.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: Data Analysis, Excel.\nStudy Time Preference: Afternoon.\nCertification: Cloud Computing.\nInternship Experience: No.\nBirth Place: Bangalore.\nHobby: Photography."
+    },
+    {
+        "student_id": "28",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 23.\nYear of Study: 4.\nGraduation Year: 2025.\nAcademic Interest: Robotics.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: Java, Web Development.\nStudy Time Preference: Night.\nCertification: Python Programming.\nInternship Experience: Yes - Cognizant.\nBirth Place: Bangalore.\nHobby: Chess."
+    },
+    {
+        "student_id": "29",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 18.\nYear of Study: 4.\nGraduation Year: 2025.\nAcademic Interest: Robotics.\nPreferred Learning Style: Reading/Writing.\nTechnical Skills: C, Embedded Systems.\nStudy Time Preference: Morning.\nCertification: Data Science Fundamentals.\nInternship Experience: No.\nBirth Place: Chennai.\nHobby: Gaming."
+    },
+    {
+        "student_id": "30",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 20.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Cloud Computing.\nPreferred Learning Style: Reading/Writing.\nTechnical Skills: Machine Learning, Python.\nStudy Time Preference: Evening.\nCertification: Python Programming.\nInternship Experience: Yes - TCS.\nBirth Place: Chennai.\nHobby: Traveling."
+    },
+    {
+        "student_id": "31",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 4.\nGraduation Year: 2025.\nAcademic Interest: Data Science.\nPreferred Learning Style: Auditory.\nTechnical Skills: Python, SQL.\nStudy Time Preference: Evening.\nCertification: Python Programming.\nInternship Experience: No.\nBirth Place: Bangalore.\nHobby: Chess."
+    },
+    {
+        "student_id": "32",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Cloud Computing.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: C, Embedded Systems.\nStudy Time Preference: Night.\nCertification: Python Programming.\nInternship Experience: Yes - Tech Mahindra.\nBirth Place: Delhi.\nHobby: Gaming."
+    },
+    {
+        "student_id": "33",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 18.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Robotics.\nPreferred Learning Style: Reading/Writing.\nTechnical Skills: Arduino, IoT.\nStudy Time Preference: Morning.\nCertification: AI Basics.\nInternship Experience: No.\nBirth Place: Pune.\nHobby: Photography."
+    },
+    {
+        "student_id": "34",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Data Science.\nPreferred Learning Style: Reading/Writing.\nTechnical Skills: Arduino, IoT.\nStudy Time Preference: Afternoon.\nCertification: Cloud Computing.\nInternship Experience: Yes - TCS.\nBirth Place: Bangalore.\nHobby: Gaming."
+    },
+    {
+        "student_id": "35",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 20.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Auditory.\nTechnical Skills: Machine Learning, Python.\nStudy Time Preference: Night.\nCertification: AI Basics.\nInternship Experience: Yes - Wipro.\nBirth Place: Hyderabad.\nHobby: Reading."
+    },
+    {
+        "student_id": "36",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 21.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Visual.\nTechnical Skills: Java, Web Development.\nStudy Time Preference: Evening.\nCertification: Data Science Fundamentals.\nInternship Experience: No.\nBirth Place: Chennai.\nHobby: Photography."
+    },
+    {
+        "student_id": "37",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 19.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Cyber Security.\nPreferred Learning Style: Auditory.\nTechnical Skills: Machine Learning, Python.\nStudy Time Preference: Afternoon.\nCertification: Cloud Computing.\nInternship Experience: Yes - Tech Mahindra.\nBirth Place: Vijayawada.\nHobby: Photography."
+    },
+    {
+        "student_id": "38",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 24.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Auditory.\nTechnical Skills: Java, Web Development.\nStudy Time Preference: Evening.\nCertification: AI Basics.\nInternship Experience: Yes - Wipro.\nBirth Place: Mumbai.\nHobby: Chess."
+    },
+    {
+        "student_id": "39",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 21.\nYear of Study: 4.\nGraduation Year: 2025.\nAcademic Interest: Data Science.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: Arduino, IoT.\nStudy Time Preference: Morning.\nCertification: Data Science Fundamentals.\nInternship Experience: Yes - Accenture.\nBirth Place: Delhi.\nHobby: Chess."
+    },
+    {
+        "student_id": "40",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 19.\nYear of Study: 3.\nGraduation Year: 2026.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: C, Embedded Systems.\nStudy Time Preference: Afternoon.\nCertification: AI Basics.\nInternship Experience: No.\nBirth Place: Vijayawada.\nHobby: Chess."
+    },
+    {
+        "student_id": "41",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 24.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Cyber Security.\nPreferred Learning Style: Visual.\nTechnical Skills: Data Analysis, Excel.\nStudy Time Preference: Evening.\nCertification: AI Basics.\nInternship Experience: No.\nBirth Place: Bangalore.\nHobby: Gaming."
+    },
+    {
+        "student_id": "42",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 21.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Data Science.\nPreferred Learning Style: Visual.\nTechnical Skills: C, Embedded Systems.\nStudy Time Preference: Evening.\nCertification: Cloud Computing.\nInternship Experience: No.\nBirth Place: Mumbai.\nHobby: Cricket."
+    },
+    {
+        "student_id": "43",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 18.\nYear of Study: 4.\nGraduation Year: 2025.\nAcademic Interest: Data Science.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: Java, Web Development.\nStudy Time Preference: Morning.\nCertification: Cloud Computing.\nInternship Experience: Yes - TCS.\nBirth Place: Vijayawada.\nHobby: Music."
+    },
+    {
+        "student_id": "44",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 19.\nYear of Study: 4.\nGraduation Year: 2025.\nAcademic Interest: Robotics.\nPreferred Learning Style: Visual.\nTechnical Skills: Python, SQL.\nStudy Time Preference: Morning.\nCertification: Data Science Fundamentals.\nInternship Experience: Yes - Wipro.\nBirth Place: Mumbai.\nHobby: Traveling."
+    },
+    {
+        "student_id": "45",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 19.\nYear of Study: 3.\nGraduation Year: 2026.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Auditory.\nTechnical Skills: Machine Learning, Python.\nStudy Time Preference: Afternoon.\nCertification: Data Science Fundamentals.\nInternship Experience: Yes - Cognizant.\nBirth Place: Hyderabad.\nHobby: Traveling."
+    },
+    {
+        "student_id": "46",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 24.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Cloud Computing.\nPreferred Learning Style: Reading/Writing.\nTechnical Skills: Data Analysis, Excel.\nStudy Time Preference: Afternoon.\nCertification: Python Programming.\nInternship Experience: No.\nBirth Place: Bangalore.\nHobby: Reading."
+    },
+    {
+        "student_id": "47",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 21.\nYear of Study: 1.\nGraduation Year: 2028.\nAcademic Interest: Embedded Systems.\nPreferred Learning Style: Visual.\nTechnical Skills: Python, SQL.\nStudy Time Preference: Morning.\nCertification: Cloud Computing.\nInternship Experience: Yes - Cognizant.\nBirth Place: Hyderabad.\nHobby: Reading."
+    },
+    {
+        "student_id": "48",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Data Science.\nPreferred Learning Style: Kinesthetic.\nTechnical Skills: Java, Web Development.\nStudy Time Preference: Night.\nCertification: Cloud Computing.\nInternship Experience: Yes - Tech Mahindra.\nBirth Place: Bangalore.\nHobby: Photography."
+    },
+    {
+        "student_id": "49",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 22.\nYear of Study: 2.\nGraduation Year: 2027.\nAcademic Interest: Artificial Intelligence.\nPreferred Learning Style: Reading/Writing.\nTechnical Skills: Python, SQL.\nStudy Time Preference: Evening.\nCertification: Machine Learning.\nInternship Experience: No.\nBirth Place: Vijayawada.\nHobby: Music."
+    },
+    {
+        "student_id": "50",
+        "content": "Student Name: .\nRoll Number: .\nDepartment: RAI.\nAge: 19.\nYear of Study: 3.\nGraduation Year: 2026.\nAcademic Interest: Cyber Security.\nPreferred Learning Style: Visual.\nTechnical Skills: Data Analysis, Excel.\nStudy Time Preference: Evening.\nCertification: Python Programming.\nInternship Experience: Yes - Tech Mahindra.\nBirth Place: Chennai.\nHobby: Photography."
+    }
+]

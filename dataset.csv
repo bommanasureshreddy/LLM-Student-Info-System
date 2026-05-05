@@ -1,0 +1,52 @@
+Sl. No.,Roll No.,Name,Gender,House,department,age,year_of_study,graduation_year,academic_interest,preferred_learning_style,technical_skills,study_time_preference,certification,internship_experience,birth_place,hobby
+1,CH.EN.U4RAI24001,AHILESH M,Male,Sudhamayi,RAI,20,1,2028,Cyber Security,Reading/Writing,"Machine Learning, Python",Afternoon,Web Development,No,Mumbai,Traveling
+2,CH.EN.U4RAI24002,Akshaya Sundar,Female, Anandamayi,RAI,19,1,2028,Embedded Systems,Reading/Writing,"Arduino, IoT",Morning,AI Basics,Yes - Tech Mahindra,Hyderabad,Cricket
+3,CH.EN.U4RAI24003,AMESH SOUROV S R,Male, Anandamayi,RAI,18,2,2027,Embedded Systems,Visual,"C, Embedded Systems",Morning,Python Programming,No,Delhi,Cricket
+4,CH.EN.U4RAI24004,B ARJUNAN,Male,Jyothirmayi,RAI,20,3,2026,Embedded Systems,Auditory,"Arduino, IoT",Night,Web Development,Yes - Infosys,Hyderabad,Photography
+5,CH.EN.U4RAI24005,BELLAMKONDA LALITH,Male, Anandamayi,RAI,18,1,2028,Embedded Systems,Auditory,"Python, SQL",Evening,Data Science Fundamentals,No,Pune,Gaming
+6,CH.EN.U4RAI24006,BLESSINA GLORYA  R,Female,Chinmayi,RAI,24,3,2026,Cyber Security,Kinesthetic,"Python, SQL",Evening,AI Basics,Yes - Infosys,Vijayawada,Chess
+7,CH.EN.U4RAI24007,BOMMANA SURESH REDDY,Male,Jyothirmayi,RAI,18,2,2027,Data Science,Visual,"Arduino, IoT",Night,Data Science Fundamentals,No,Hyderabad,Gaming
+8,CH.EN.U4RAI24008,C VISHWESH,Male,Chinmayi,RAI,23,2,2027,Embedded Systems,Reading/Writing,"C, Embedded Systems",Night,Machine Learning,Yes - Wipro,Pune,Traveling
+9,CH.EN.U4RAI24009,Chandra Sekharendran Ramanathan,Male, Anandamayi,RAI,20,1,2028,Embedded Systems,Visual,"Python, SQL",Morning,Web Development,No,Pune,Chess
+10,CH.EN.U4RAI24010,DHANUSH S,Male,Chinmayi,RAI,22,3,2026,Robotics,Reading/Writing,"Data Analysis, Excel",Night,Python Programming,No,Delhi,Reading
+11,CH.EN.U4RAI24011,DHARANEESHWARAN L,Male,Jyothirmayi,RAI,22,1,2028,Robotics,Auditory,"Data Analysis, Excel",Afternoon,Web Development,Yes - Tech Mahindra,Bangalore,Chess
+12,CH.EN.U4RAI24012,GARLAPATI J V P L SAI SUHAS,Male,Chinmayi,RAI,22,2,2027,Cloud Computing,Kinesthetic,"Arduino, IoT",Evening,Python Programming,No,Pune,Reading
+13,CH.EN.U4RAI24013,HARSADA MEENAKSHI R,Female,Chinmayi,RAI,22,3,2026,Data Science,Visual,"Data Analysis, Excel",Evening,Machine Learning,No,Bangalore,Traveling
+14,CH.EN.U4RAI24014,JANUPALA VENKATA CHARITHA,Female,Sudhamayi,RAI,22,3,2026,Cloud Computing,Reading/Writing,"Java, Web Development",Morning,Data Science Fundamentals,Yes - TCS,Pune,Chess
+15,CH.EN.U4RAI24015,KAGITALA LAKSHMI RAMANI REDDY,Female,Chinmayi,RAI,24,1,2028,Embedded Systems,Auditory,"C, Embedded Systems",Evening,Machine Learning,No,Delhi,Cricket
+16,CH.EN.U4RAI24016,KEVIN VICTOR,Male,Sudhamayi,RAI,20,4,2025,Cloud Computing,Auditory,"Data Analysis, Excel",Morning,Web Development,Yes - Wipro,Vijayawada,Photography
+17,CH.EN.U4RAI24017,KOLLURI SRI SASANKA RUSHIMITHRA,Male,Jyothirmayi,RAI,22,1,2028,Machine Learning,Visual,"Arduino, IoT",Night,Cloud Computing,Yes - Cognizant,Mumbai,Photography
+18,CH.EN.U4RAI24018,KONDAPALLI SRAVANTHI,Female,Jyothirmayi,RAI,22,3,2026,Machine Learning,Kinesthetic,"Python, SQL",Evening,Web Development,Yes - Tech Mahindra,Pune,Traveling
+19,CH.EN.U4RAI24019,KORRAPATI VYSHNAVI,Female,Sudhamayi,RAI,24,1,2028,Machine Learning,Visual,"Java, Web Development",Evening,Cloud Computing,No,Mumbai,Chess
+20,CH.EN.U4RAI24020,M S Nidhi,Female,Chinmayi,RAI,23,2,2027,Artificial Intelligence,Auditory,"Java, Web Development",Afternoon,Python Programming,Yes - Cognizant,Mumbai,Photography
+21,CH.EN.U4RAI24021,MAGANTI RIKHITA SAI,Female,Jyothirmayi,RAI,18,2,2027,Machine Learning,Kinesthetic,"Java, Web Development",Morning,Cloud Computing,Yes - Accenture,Hyderabad,Chess
+22,CH.EN.U4RAI24022,MUKULSAI S,Male,Sudhamayi,RAI,21,1,2028,Cyber Security,Visual,"Arduino, IoT",Morning,Web Development,Yes - Wipro,Bangalore,Music
+23,CH.EN.U4RAI24023,NAREN NARAYANA R,Male, Anandamayi,RAI,20,1,2028,Embedded Systems,Kinesthetic,"C, Embedded Systems",Evening,Web Development,No,Pune,Chess
+24,CH.EN.U4RAI24024,NAVEEN S K,Male, Anandamayi,RAI,21,3,2026,Cyber Security,Visual,"Python, SQL",Afternoon,Machine Learning,No,Bangalore,Cricket
+25,CH.EN.U4RAI24025,PENUMATSA SRIHITHA,Female,Chinmayi,RAI,21,4,2025,Cyber Security,Auditory,"Data Analysis, Excel",Evening,Python Programming,No,Chennai,Photography
+26,CH.EN.U4RAI24026,PRASANNA NARAYAN.V,Male, Anandamayi,RAI,20,1,2028,Data Science,Auditory,"C, Embedded Systems",Evening,Web Development,Yes - Infosys,Bangalore,Gaming
+27,CH.EN.U4RAI24027,R K RAHUL,Male, Anandamayi,RAI,22,2,2027,Cyber Security,Visual,"Arduino, IoT",Evening,Machine Learning,No,Vijayawada,Music
+28,CH.EN.U4RAI24028,Rishi Kesavan S,Male,Jyothirmayi,RAI,24,3,2026,Robotics,Kinesthetic,"Data Analysis, Excel",Afternoon,Cloud Computing,No,Bangalore,Photography
+29,CH.EN.U4RAI24029,Ruban sri P,Male,Sudhamayi,RAI,23,4,2025,Robotics,Kinesthetic,"Java, Web Development",Night,Python Programming,Yes - Cognizant,Bangalore,Chess
+30,CH.EN.U4RAI24030,S T Thunhaal,Male, Anandamayi,RAI,18,4,2025,Robotics,Reading/Writing,"C, Embedded Systems",Morning,Data Science Fundamentals,No,Chennai,Gaming
+31,CH.EN.U4RAI24031,Sadhana B,Female,Jyothirmayi,RAI,20,2,2027,Cloud Computing,Reading/Writing,"Machine Learning, Python",Evening,Python Programming,Yes - TCS,Chennai,Traveling
+32,CH.EN.U4RAI24032,Sarvesh B,Male,Sudhamayi,RAI,22,4,2025,Data Science,Auditory,"Python, SQL",Evening,Python Programming,No,Bangalore,Chess
+33,CH.EN.U4RAI24034,SOWMIYA M,Female,Sudhamayi,RAI,22,2,2027,Cloud Computing,Kinesthetic,"C, Embedded Systems",Night,Python Programming,Yes - Tech Mahindra,Delhi,Gaming
+34,CH.EN.U4RAI24035,SRIVARDHAN S,Male,Chinmayi,RAI,18,1,2028,Robotics,Reading/Writing,"Arduino, IoT",Morning,AI Basics,No,Pune,Photography
+35,CH.EN.U4RAI24036,SWETHA B,Female, Anandamayi,RAI,22,2,2027,Data Science,Reading/Writing,"Arduino, IoT",Afternoon,Cloud Computing,Yes - TCS,Bangalore,Gaming
+36,CH.EN.U4RAI24037,T.TEJASWI,Female, Anandamayi,RAI,20,1,2028,Embedded Systems,Auditory,"Machine Learning, Python",Night,AI Basics,Yes - Wipro,Hyderabad,Reading
+37,CH.EN.U4RAI24038,THAMALAMPUDI VIJAYARAMAREDDY,Male,Sudhamayi,RAI,21,1,2028,Embedded Systems,Visual,"Java, Web Development",Evening,Data Science Fundamentals,No,Chennai,Photography
+38,CH.EN.U4RAI24039,V S Vijay Ganesh,Male,Chinmayi,RAI,19,1,2028,Cyber Security,Auditory,"Machine Learning, Python",Afternoon,Cloud Computing,Yes - Tech Mahindra,Vijayawada,Photography
+39,CH.EN.U4RAI24040,Sam Priyesh V,Male,Sudhamayi,RAI,24,1,2028,Embedded Systems,Auditory,"Java, Web Development",Evening,AI Basics,Yes - Wipro,Mumbai,Chess
+40,CH.EN.U4RAI24041,VADDI TEJESWARI,Female,Jyothirmayi,RAI,21,4,2025,Data Science,Kinesthetic,"Arduino, IoT",Morning,Data Science Fundamentals,Yes - Accenture,Delhi,Chess
+41,CH.EN.U4RAI24042,VEMPALLI VINOD KUMAR REDDY,Male,Jyothirmayi,RAI,19,3,2026,Embedded Systems,Kinesthetic,"C, Embedded Systems",Afternoon,AI Basics,No,Vijayawada,Chess
+42,CH.EN.U4RAI24043,Vidhessh J,Male,Jyothirmayi,RAI,24,2,2027,Cyber Security,Visual,"Data Analysis, Excel",Evening,AI Basics,No,Bangalore,Gaming
+43,CH.EN.U4RAI24044,VOMA SHARAN,Male,Sudhamayi,RAI,21,2,2027,Data Science,Visual,"C, Embedded Systems",Evening,Cloud Computing,No,Mumbai,Cricket
+44,CH.EN.U4RAI24045,VUPPALA PUNITH,Male,Sudhamayi,RAI,18,4,2025,Data Science,Kinesthetic,"Java, Web Development",Morning,Cloud Computing,Yes - TCS,Vijayawada,Music
+45,CH.EN.U4RAI24046,VURA TEJ PRANEETH,Male,Sudhamayi,RAI,19,4,2025,Robotics,Visual,"Python, SQL",Morning,Data Science Fundamentals,Yes - Wipro,Mumbai,Traveling
+46,CH.EN.U4RAI24047,YOGESH ADITYA REVATHI SADISH SENDIL,Male,Chinmayi,RAI,19,3,2026,Embedded Systems,Auditory,"Machine Learning, Python",Afternoon,Data Science Fundamentals,Yes - Cognizant,Hyderabad,Traveling
+47,CH.EN.U4RAI24048,P CHAARVI SREE,Female, Anandamayi,RAI,24,1,2028,Cloud Computing,Reading/Writing,"Data Analysis, Excel",Afternoon,Python Programming,No,Bangalore,Reading
+48,CH.EN.U4RAI24049,Liresh N V,Male,Chinmayi,RAI,21,1,2028,Embedded Systems,Visual,"Python, SQL",Morning,Cloud Computing,Yes - Cognizant,Hyderabad,Reading
+49,CH.EN.U4RAI24050,PERALI BHARGAVA SAI,Male,Chinmayi,RAI,22,2,2027,Data Science,Kinesthetic,"Java, Web Development",Night,Cloud Computing,Yes - Tech Mahindra,Bangalore,Photography
+50,CH.EN.U4RAI24051,LAKSHYA M,Female,Sudhamayi,RAI,22,2,2027,Artificial Intelligence,Reading/Writing,"Python, SQL",Evening,Machine Learning,No,Vijayawada,Music
+51,CH.EN.U4RAI24052,Dasari Jermy Vincent,Male,Jyothirmayi,RAI,19,3,2026,Cyber Security,Visual,"Data Analysis, Excel",Evening,Python Programming,Yes - Tech Mahindra,Chennai,Photography

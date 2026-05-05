@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LLM Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet"/>
+  <style>
+    :root{--bg:#0a0a0f;--surface:#12121a;--card:#1a1a26;--border:#2a2a3e;--accent:#7c3aed;--accent2:#06b6d4;--green:#10b981;--red:#ef4444;--yellow:#f59e0b;--text:#e2e2f0;--muted:#6b6b8a;--font-head:'Syne',sans-serif;--font-mono:'Space Mono',monospace;}
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{background:var(--bg);color:var(--text);font-family:var(--font-mono);min-height:100vh;}
+    body::before{content:'';position:fixed;inset:0;background-image:linear-gradient(rgba(124,58,237,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(124,58,237,0.04) 1px,transparent 1px);background-size:40px 40px;pointer-events:none;z-index:0;}
+    .wrapper{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:32px 20px;}
+    header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);padding-bottom:24px;margin-bottom:36px;}
+    .logo{display:flex;align-items:center;gap:12px;}
+    .logo-icon{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-size:20px;}
+    .logo-text{font-family:var(--font-head);font-size:22px;font-weight:800;}
+    .logo-sub{font-size:11px;color:var(--muted);margin-top:2px;}
+    #status-badge{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--border);padding:8px 16px;border-radius:100px;font-size:12px;}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--muted);}
+    .dot.online{background:var(--green);box-shadow:0 0 8px var(--green);animation:pulse 2s infinite;}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
+    .tabs{display:flex;gap:4px;background:var(--surface);border:1px solid var(--border);padding:4px;border-radius:12px;margin-bottom:32px;}
+    .tab{flex:1;padding:10px;border:none;background:transparent;color:var(--muted);font-family:var(--font-mono);font-size:13px;cursor:pointer;border-radius:8px;transition:all .2s;}
+    .tab.active{background:var(--accent);color:#fff;}
+    .tab:hover:not(.active){color:var(--text);background:var(--border);}
+    .tab-content{display:none;}.tab-content.active{display:block;}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:24px;margin-bottom:20px;}
+    .card-title{font-family:var(--font-head);font-size:15px;font-weight:600;margin-bottom:16px;display:flex;align-items:center;gap:8px;}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+    @media(max-width:640px){.grid2{grid-template-columns:1fr;}}
+    .stat-box{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px;}
+    .stat-label{font-size:11px;color:var(--muted);margin-bottom:4px;text-transform:uppercase;letter-spacing:.08em;}
+    .stat-value{font-family:var(--font-head);font-size:28px;font-weight:800;color:var(--accent2);}
+    .data-table{width:100%;border-collapse:collapse;font-size:12px;}
+    .data-table th{text-align:left;padding:10px 12px;background:var(--surface);color:var(--muted);font-weight:400;text-transform:uppercase;letter-spacing:.06em;border-bottom:1px solid var(--border);}
+    .data-table td{padding:10px 12px;border-bottom:1px solid var(--border);max-width:300px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+    .data-table tr:last-child td{border-bottom:none;}
+    .data-table tr:hover td{background:var(--surface);}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:8px;border:none;font-family:var(--font-mono);font-size:13px;cursor:pointer;transition:all .2s;}
+    .btn-primary{background:var(--accent);color:#fff;}.btn-primary:hover{background:#6d28d9;transform:translateY(-1px);}
+    .btn-secondary{background:var(--surface);color:var(--text);border:1px solid var(--border);}.btn-secondary:hover{border-color:var(--accent);color:var(--accent);}
+    .btn-success{background:var(--green);color:#fff;}.btn-success:hover{opacity:.85;}
+    .btn:disabled{opacity:.4;cursor:not-allowed;transform:none!important;}
+    .btn-lg{padding:14px 28px;font-size:14px;}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;}
+    @media(max-width:640px){.form-row{grid-template-columns:1fr;}}
+    .form-group label{display:block;font-size:11px;color:var(--muted);margin-bottom:6px;text-transform:uppercase;letter-spacing:.06em;}
+    .form-group input,.form-group select{width:100%;background:var(--surface);border:1px solid var(--border);color:var(--text);font-family:var(--font-mono);font-size:13px;padding:10px 12px;border-radius:8px;outline:none;transition:border-color .2s;}
+    .form-group input:focus,.form-group select:focus{border-color:var(--accent);}
+    .progress-bar-wrap{background:var(--surface);border-radius:100px;height:6px;overflow:hidden;margin:8px 0;}
+    .progress-bar-fill{height:100%;border-radius:100px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .4s ease;width:0%;}
+    .terminal{background:#050508;border:1px solid var(--border);border-radius:10px;padding:16px;font-size:12px;line-height:1.8;height:220px;overflow-y:auto;color:#a0a0b8;}
+    .terminal .log-ok{color:var(--green);}.terminal .log-err{color:var(--red);}.terminal .log-info{color:var(--accent2);}.terminal .log-warn{color:var(--yellow);}
+    .stage-bar{display:flex;gap:6px;margin:12px 0;}
+    .stage{flex:1;padding:6px 4px;border-radius:6px;text-align:center;font-size:10px;background:var(--surface);border:1px solid var(--border);color:var(--muted);transition:all .3s;}
+    .stage.active{background:var(--accent);color:#fff;border-color:var(--accent);}
+    .stage.done{background:var(--green);color:#fff;border-color:var(--green);}
+    #chat-messages{height:380px;overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding:16px;}
+    .msg{max-width:78%;padding:12px 16px;border-radius:12px;font-size:13px;line-height:1.6;animation:msgIn .2s ease;}
+    @keyframes msgIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+    .msg.user{align-self:flex-end;background:var(--accent);color:#fff;border-bottom-right-radius:3px;}
+    .msg.bot{align-self:flex-start;background:var(--surface);border:1px solid var(--border);border-bottom-left-radius:3px;}
+    .msg.bot .sender{font-size:10px;color:var(--accent2);margin-bottom:4px;}
+    .msg.typing span{display:inline-block;width:6px;height:6px;background:var(--muted);border-radius:50%;margin:0 2px;animation:bounce 1.2s infinite;}
+    .msg.typing span:nth-child(2){animation-delay:.2s;}.msg.typing span:nth-child(3){animation-delay:.4s;}
+    @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    .chat-input-row{display:flex;gap:10px;padding:16px;border-top:1px solid var(--border);}
+    #chat-input{flex:1;background:var(--surface);border:1px solid var(--border);color:var(--text);font-family:var(--font-mono);font-size:14px;padding:12px 16px;border-radius:10px;outline:none;resize:none;transition:border-color .2s;}
+    #chat-input:focus{border-color:var(--accent);}
+    .alert{padding:12px 16px;border-radius:8px;font-size:13px;margin-bottom:16px;border-left:3px solid;}
+    .alert-info{background:rgba(6,182,212,0.08);border-color:var(--accent2);color:var(--accent2);}
+    .alert-warn{background:rgba(245,158,11,0.08);border-color:var(--yellow);color:var(--yellow);}
+    .alert-success{background:rgba(16,185,129,0.08);border-color:var(--green);color:var(--green);}
+    .steps{display:flex;flex-direction:column;gap:12px;}
+    .step{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;background:var(--surface);border:1px solid var(--border);border-radius:10px;}
+    .step.done{border-color:var(--green);}.step.active{border-color:var(--accent);}
+    .step-num{width:28px;height:28px;border-radius:50%;flex-shrink:0;background:var(--border);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;}
+    .step.done .step-num{background:var(--green);color:#fff;}.step.active .step-num{background:var(--accent);color:#fff;}
+    .step-text{font-size:13px;line-height:1.5;}
+    .step-label{font-family:var(--font-head);font-weight:600;margin-bottom:3px;}
+    .step-desc{color:var(--muted);font-size:12px;}
+  </style>
+</head>
+<body>
+<div class="wrapper">
+
+  <header>
+    <div class="logo">
+      <div class="logo-icon">🧠</div>
+      <div>
+        <div class="logo-text">LLM Studio</div>
+        <div class="logo-sub">Train · Fine-tune · Deploy</div>
+      </div>
+    </div>
+    <div id="status-badge">
+      <div class="dot" id="status-dot"></div>
+      <span id="status-text">Connecting...</span>
+    </div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" onclick="switchTab('dataset',this)">📊 Dataset</button>
+    <button class="tab" onclick="switchTab('train',this)">⚡ Train</button>
+    <button class="tab" onclick="switchTab('chat',this)">💬 Chat</button>
+    <button class="tab" onclick="switchTab('guide',this)">📖 Guide</button>
+  </div>
+
+  <!-- DATASET TAB -->
+  <div id="tab-dataset" class="tab-content active">
+    <div class="alert alert-info">💡 Place your <strong>dataset.csv</strong> in the project folder and make sure backend is running.</div>
+    <div class="grid2">
+      <div class="stat-box"><div class="stat-label">Total Rows</div><div class="stat-value" id="stat-rows">—</div></div>
+      <div class="stat-box"><div class="stat-label">Avg Input Len</div><div class="stat-value" id="stat-in">—</div></div>
+      <div class="stat-box"><div class="stat-label">Avg Output Len</div><div class="stat-value" id="stat-out">—</div></div>
+      <div class="stat-box"><div class="stat-label">Max Input Len</div><div class="stat-value" id="stat-maxin">—</div></div>
+    </div>
+    <div class="card" style="margin-top:20px">
+      <div class="card-title"><span>📋</span> Dataset Preview (first 5 rows)</div>
+      <div style="overflow-x:auto">
+        <table class="data-table" id="preview-table">
+          <tbody><tr><td colspan="2" style="color:var(--muted)">Click "Load Preview" to fetch data</td></tr></tbody>
+        </table>
+      </div>
+      <br>
+      <button class="btn btn-secondary" onclick="loadPreview()">🔄 Load Preview</button>
+    </div>
+  </div>
+
+  <!-- TRAIN TAB -->
+  <div id="tab-train" class="tab-content">
+    <div class="card">
+      <div class="card-title"><span>⚙️</span> Training Configuration</div>
+      <div class="form-row">
+        <div class="form-group">
+          <label>Base Model</label>
+          <select id="cfg-model">
+            <option value="distilgpt2">DistilGPT-2 (smallest)</option>
+            <option value="gpt2">GPT-2 (small, fast)</option>
+            <option value="EleutherAI/gpt-neo-125M">GPT-Neo 125M</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>CSV Path</label>
+          <input id="cfg-csv" value="C:/Users/bomma/Desktop/my_llm_project/dataset.csv"/>
+        </div>
+        <div class="form-group">
+          <label>Input Column</label>
+          <input id="cfg-input-col" value="input"/>
+        </div>
+        <div class="form-group">
+          <label>Output Column</label>
+          <input id="cfg-output-col" value="output"/>
+        </div>
+        <div class="form-group">
+          <label>Epochs</label>
+          <input id="cfg-epochs" type="number" value="20" min="1" max="50"/>
+        </div>
+        <div class="form-group">
+          <label>Batch Size</label>
+          <input id="cfg-batch" type="number" value="1" min="1" max="4"/>
+        </div>
+      </div>
+      <div class="alert alert-warn" style="margin-top:8px">⚠️ These fields are display-only — values are set in <strong>backend_app.py CONFIG</strong>.</div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>🚀</span> Training Control</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px">
+        <button class="btn btn-primary btn-lg" id="btn-train" onclick="startTraining()">⚡ Start Fine-tuning</button>
+        <button class="btn btn-success btn-lg" id="btn-load" onclick="loadModel()">📦 Load Model</button>
+      </div>
+
+      <!-- Stage indicators -->
+      <div class="stage-bar">
+        <div class="stage" id="stage-idle">Idle</div>
+        <div class="stage" id="stage-loading_data">Loading</div>
+        <div class="stage" id="stage-tokenizing">Tokenizing</div>
+        <div class="stage" id="stage-loading_model">Loading Model</div>
+        <div class="stage" id="stage-training">Training</div>
+        <div class="stage" id="stage-saving">Saving</div>
+        <div class="stage" id="stage-done">Done ✓</div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:4px">
+        <span id="progress-label">Training Progress</span>
+        <span id="progress-pct">0%</span>
+      </div>
+      <div class="progress-bar-wrap"><div class="progress-bar-fill" id="progress-fill"></div></div>
+
+      <br>
+      <div class="card-title" style="margin-top:8px"><span>📟</span> Training Log</div>
+      <div class="terminal" id="train-log">
+        <div class="log-info">→ Ready. Click "Start Fine-tuning" to begin.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHAT TAB -->
+  <div id="tab-chat" class="tab-content">
+    <div class="alert alert-info" id="chat-alert">ℹ️ Complete training and click <strong>Load Model</strong> from the Train tab before chatting.</div>
+    <div class="card" style="padding:0;overflow:hidden">
+      <div style="padding:16px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between">
+        <div class="card-title" style="margin:0"><span>💬</span> Chat with your LLM</div>
+        <button class="btn btn-secondary" style="padding:6px 12px;font-size:11px" onclick="clearChat()">Clear</button>
+      </div>
+      <div id="chat-messages">
+        <div class="msg bot">
+          <div class="sender">🧠 LLM</div>
+          Hi! I'm your fine-tuned student LLM. Load the model from the Train tab, then ask me about a student — e.g. "Student Ravi from CSE department, age 20"
+        </div>
+      </div>
+      <div class="chat-input-row">
+        <textarea id="chat-input" rows="2" placeholder="Type your message... (Enter to send)"></textarea>
+        <button class="btn btn-primary" onclick="sendMessage()" style="align-self:flex-end">Send →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GUIDE TAB -->
+  <div id="tab-guide" class="tab-content">
+    <div class="card">
+      <div class="card-title"><span>📖</span> Setup Guide</div>
+      <div class="steps">
+        <div class="step done">
+          <div class="step-num">✓</div>
+          <div class="step-text">
+            <div class="step-label">Install Dependencies</div>
+            <div class="step-desc"><code style="color:var(--accent2)">pip install flask flask-cors pandas transformers torch datasets accelerate</code></div>
+          </div>
+        </div>
+        <div class="step done">
+          <div class="step-num">✓</div>
+          <div class="step-text">
+            <div class="step-label">Place dataset.csv in project folder</div>
+            <div class="step-desc">Your CSV needs: Name, department, age, year_of_study, birth_place, academic_interest, technical_skills, preferred_learning_style, study_time_preference, hobby, certification, internship_experience</div>
+          </div>
+        </div>
+        <div class="step active">
+          <div class="step-num">3</div>
+          <div class="step-text">
+            <div class="step-label">Run backend: python backend_app.py</div>
+            <div class="step-desc">Server starts at http://localhost:5000. Green dot = connected.</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-text">
+            <div class="step-label">Click Start Fine-tuning</div>
+            <div class="step-desc">Training runs in background (~10-20 min on CPU). Watch CMD terminal for "Epoch X/20 done".</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-text">
+            <div class="step-label">Click Load Model after training completes</div>
+            <div class="step-desc">Wait for "TRAINING COMPLETE" in CMD, then click Load Model. Status badge changes to "Model Loaded ✓".</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">6</div>
+          <div class="step-text">
+            <div class="step-label">Chat with your model</div>
+            <div class="step-desc">Go to Chat tab. Example: "Student Suresh from CSE department, age 20, year of study 2, born in Chennai"</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><span>❓</span> Common Issues</div>
+      <table class="data-table">
+        <thead><tr><th>Problem</th><th>Fix</th></tr></thead>
+        <tbody>
+          <tr><td>undefined in log</td><td>✅ Fixed in this version — response parsing corrected</td></tr>
+          <tr><td>Type: Value repeating</td><td>repetition_penalty=2.5 applied in backend</td></tr>
+          <tr><td>Request failed</td><td>Training now runs in background thread</td></tr>
+          <tr><td>Out of memory</td><td>batch_size is already set to 1</td></tr>
+          <tr><td>Gibberish output</td><td>Increase epochs to 20+ in CONFIG</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+<script>
+const API = "http://localhost:5000";
+let trainingPollInterval = null;
+let lastProgress = "idle";
+
+// ── TABS ──
+function switchTab(name, el) {
+  document.querySelectorAll(".tab-content").forEach(t => t.classList.remove("active"));
+  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  document.getElementById("tab-" + name).classList.add("active");
+  el.classList.add("active");
+}
+
+// ── STATUS CHECK ──
+async function checkStatus() {
+  try {
+    const r = await fetch(`${API}/api/status`);
+    const d = await r.json();
+    document.getElementById("status-dot").className = "dot online";
+    if (d.model_loaded) {
+      document.getElementById("status-text").textContent = "Model Loaded ✓";
+      document.getElementById("chat-alert").style.display = "none";
+    } else {
+      document.getElementById("status-text").textContent = "Backend Online";
+    }
+  } catch {
+    document.getElementById("status-dot").className = "dot";
+    document.getElementById("status-text").textContent = "Backend Offline";
+  }
+}
+
+// ── DATASET PREVIEW ──
+async function loadPreview() {
+  try {
+    const [previewRes, statsRes] = await Promise.all([
+      fetch(`${API}/api/dataset/preview`),
+      fetch(`${API}/api/dataset/stats`)
+    ]);
+    const preview = await previewRes.json();
+    const stats = await statsRes.json();
+
+    if (preview.error) { alert("Error: " + preview.error); return; }
+
+    document.getElementById("stat-rows").textContent   = stats.total_rows   || "—";
+    document.getElementById("stat-in").textContent     = stats.avg_input_length  ? stats.avg_input_length  + " ch" : "—";
+    document.getElementById("stat-out").textContent    = stats.avg_output_length ? stats.avg_output_length + " ch" : "—";
+    document.getElementById("stat-maxin").textContent  = stats.max_input_length  ? stats.max_input_length  + " ch" : "—";
+
+    const rows = preview.preview || [];
+    if (!rows.length) return;
+    const cols = Object.keys(rows[0]);
+    const table = document.getElementById("preview-table");
+    table.innerHTML =
+      `<thead><tr>${cols.map(c=>`<th>${c}</th>`).join("")}</tr></thead>` +
+      `<tbody>${rows.map(r=>`<tr>${cols.map(c=>`<td title="${r[c]}">${r[c]}</td>`).join("")}</tr>`).join("")}</tbody>`;
+  } catch(e) {
+    alert("Could not load dataset. Is backend running at localhost:5000?");
+  }
+}
+
+// ── TRAINING LOG ──
+function addLog(msg, type="info") {
+  const log = document.getElementById("train-log");
+  const div = document.createElement("div");
+  div.className = `log-${type}`;
+  div.textContent = `[${new Date().toLocaleTimeString()}] ${msg}`;
+  log.appendChild(div);
+  log.scrollTop = log.scrollHeight;
+}
+
+function setProgress(pct, label) {
+  document.getElementById("progress-fill").style.width = pct + "%";
+  document.getElementById("progress-pct").textContent = pct + "%";
+  if (label) document.getElementById("progress-label").textContent = label;
+}
+
+// Stage progress map
+const stageOrder = ["idle","loading_data","tokenizing","loading_model","training","saving","done"];
+const stagePct   = {idle:0, loading_data:15, tokenizing:30, loading_model:45, training:80, saving:95, done:100};
+
+function updateStages(progress) {
+  stageOrder.forEach(s => {
+    const el = document.getElementById("stage-" + s);
+    if (!el) return;
+    const idx      = stageOrder.indexOf(s);
+    const curIdx   = stageOrder.indexOf(progress);
+    if (idx < curIdx)       { el.className = "stage done"; }
+    else if (idx === curIdx){ el.className = "stage active"; }
+    else                    { el.className = "stage"; }
+  });
+}
+
+// Poll /api/train/status during training
+function startPolling() {
+  if (trainingPollInterval) clearInterval(trainingPollInterval);
+  trainingPollInterval = setInterval(async () => {
+    try {
+      const r = await fetch(`${API}/api/train/status`);
+      const d = await r.json();
+
+      const progress = d.progress || "idle";
+      const message  = d.message  || "";
+      const epoch    = d.epoch    || 0;
+      const total    = d.total_epochs || 20;
+      const loss     = d.loss !== null && d.loss !== undefined ? ` | Loss: ${d.loss}` : "";
+
+      // Only log when something changes
+      if (progress !== lastProgress) {
+        const typeMap = {loading_data:"info", tokenizing:"info", loading_model:"info", training:"warn", saving:"info", done:"ok", error:"err"};
+        addLog(message || progress, typeMap[progress] || "info");
+        lastProgress = progress;
+      }
+
+      // Update epoch line
+      if (progress === "training" && epoch > 0) {
+        const epochPct = Math.round(45 + (epoch / total) * 35);
+        setProgress(epochPct, `Epoch ${epoch}/${total}${loss}`);
+        updateStages("training");
+      } else {
+        setProgress(stagePct[progress] || 0, message || progress);
+        updateStages(progress);
+      }
+
+      if (progress === "done") {
+        clearInterval(trainingPollInterval);
+        trainingPollInterval = null;
+        addLog("✅ Training complete! Now click 'Load Model'.", "ok");
+        setProgress(100, "Training Complete ✅");
+        updateStages("done");
+        document.getElementById("btn-train").disabled = false;
+      }
+
+      if (progress === "error") {
+        clearInterval(trainingPollInterval);
+        addLog("❌ " + message, "err");
+        document.getElementById("btn-train").disabled = false;
+      }
+
+    } catch { /* backend temporarily unreachable */ }
+  }, 2000);
+}
+
+async function startTraining() {
+  const btn = document.getElementById("btn-train");
+  btn.disabled = true;
+  lastProgress = "idle";
+  addLog("Sending training request to backend...", "info");
+
+  try {
+    const r = await fetch(`${API}/api/train`, { method: "POST" });
+    const d = await r.json();
+
+    // ✅ FIX: safely read status field
+    const statusMsg = (d && d.status) ? d.status : "Training started";
+    const hint      = (d && d.message) ? d.message : "Watch CMD terminal for epoch logs";
+
+    addLog("✅ " + statusMsg, "ok");
+    addLog("ℹ️ " + hint, "info");
+    startPolling();
+  } catch(e) {
+    addLog("❌ Could not reach backend. Is python backend_app.py running?", "err");
+    btn.disabled = false;
+  }
+}
+
+async function loadModel() {
+  const btn = document.getElementById("btn-load");
+  btn.disabled = true;
+  addLog("Loading model into memory...", "info");
+
+  try {
+    const r = await fetch(`${API}/api/load`, { method: "POST" });
+    const d = await r.json();
+
+    // ✅ FIX: safely read status or error field
+    if (d && d.error) {
+      addLog("❌ " + d.error, "err");
+    } else {
+      const msg = (d && d.status) ? d.status : "Model loaded";
+      addLog("✅ " + msg, "ok");
+      document.getElementById("chat-alert").style.display = "none";
+      document.getElementById("status-dot").className = "dot online";
+      document.getElementById("status-text").textContent = "Model Loaded ✓";
+      addLog("→ Go to Chat tab and start asking questions!", "info");
+    }
+  } catch {
+    addLog("❌ Failed to load model. Is backend running?", "err");
+  }
+  btn.disabled = false;
+}
+
+// ── CHAT ──
+function addMsg(content, role) {
+  const box = document.getElementById("chat-messages");
+  const div = document.createElement("div");
+  div.className = `msg ${role}`;
+  if (role === "bot") {
+    div.innerHTML = `<div class="sender">🧠 LLM</div>${content}`;
+  } else {
+    div.textContent = content;
+  }
+  box.appendChild(div);
+  box.scrollTop = box.scrollHeight;
+  return div;
+}
+
+async function sendMessage() {
+  const input = document.getElementById("chat-input");
+  const prompt = input.value.trim();
+  if (!prompt) return;
+  input.value = "";
+
+  addMsg(prompt, "user");
+
+  const typing = document.createElement("div");
+  typing.className = "msg bot typing";
+  typing.innerHTML = '<div class="sender">🧠 LLM</div><span></span><span></span><span></span>';
+  document.getElementById("chat-messages").appendChild(typing);
+  document.getElementById("chat-messages").scrollTop = 99999;
+
+  try {
+    const r = await fetch(`${API}/api/chat`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ prompt })
+    });
+    const d = await r.json();
+    typing.remove();
+
+    // ✅ FIX: safely read response field
+    const reply = (d && d.response) ? d.response : (d && d.error) ? "❌ " + d.error : "No response received";
+    addMsg(reply, "bot");
+  } catch {
+    typing.remove();
+    addMsg("❌ Could not reach backend. Make sure python backend_app.py is running.", "bot");
+  }
+}
+
+document.getElementById("chat-input").addEventListener("keydown", e => {
+  if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); sendMessage(); }
+});
+
+function clearChat() {
+  document.getElementById("chat-messages").innerHTML =
+    `<div class="msg bot"><div class="sender">🧠 LLM</div>Chat cleared! Ask me about any student.</div>`;
+}
+
+// ── INIT ──
+checkStatus();
+setInterval(checkStatus, 5000);
+</script>
+</body>
+</html>
